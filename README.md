@@ -13,6 +13,7 @@ An interactive Streamlit app to classify mushrooms as edible or poisonous. It sh
 
 
 ## Images
+https://github.com/user-attachments/assets/1d2876dc-7380-41b7-8142-993b354dcd0f
 ![](images/demo.mp4)
 ![](images/image.png)
 ![](images/image-1.png)
